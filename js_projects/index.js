@@ -13,7 +13,7 @@ const supabase = createClient(
 
 
 app.use(express.json())
-app.use(express.static("public"))
+app.use(express.static(__dirname + '/public'));
 
 app.get("/", (req, res) => {
     res.redirect("/about_page.html");
