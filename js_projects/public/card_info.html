@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href ="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu-Gi-Oh Card Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="about_page.html">About</a>
+        <a href="card_info.html">Card Information</a>
+        <a href="card_market.html">Card Marketplace</a>
+        
+    </nav>
+
+    <h1>Yu-Gi-Oh Card Information</h1>
+
+    <p>Search for a Yu-Gi-Oh card to view its details.</p>
+
+    <form id="searchForm">
+        <input
+            type="text"
+            id="cardSearch"
+            placeholder="Enter card name"
+            required
+        >
+        <button type="submit">Search</button>
+    </form>
+
+    <p id="loading"></p>
+    <canvas id="card_attributeCHart"></canvas>
+    <div class="swiper">
+
+        <div class ="swiper-wrapper" id="results"></div>
+        <div class ="swiper-button-prev swiper-button-last"></div>
+        <div class ="swiper-button-next"></div>
+        <div class ="swiper-pagination" ></div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="test.js"></script>
+</body>
+</html>

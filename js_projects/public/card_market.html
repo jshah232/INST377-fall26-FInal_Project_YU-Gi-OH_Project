@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yu-Gi-Oh Card Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="about_page.html">About</a>
+        <a href="card_info.html">Card Information</a>
+        <a href="card_market.html">Card Marketplace</a>
+        
+    </nav>
+
+    <h1>Yu-Gi-Oh Card Marketplace</h1>
+
+    <p>Search cards to compare estimated prices and find places to buy them.</p>
+
+    <form id="searchForm">
+        <input
+            type="text"
+            id="cardSearch"
+            placeholder="Search for a card"
+            required
+        >
+        <button type="submit">Search Prices</button>
+    </form>
+    <p id="loading"></p>
+
+    <div class="marketplace">
+        <div id="results"></div>
+
+        <div class="fav_section">
+            <h2>Favorite Cards</h2>
+            <div id="favorites"></div>
+        </div>
+    </div>
+
+    <script src="test2.js"></script>
+
+</body>
+</html>

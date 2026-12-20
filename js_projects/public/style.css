@@ -1,0 +1,142 @@
+.swiper {
+    width: 90%;
+    margin: 30px auto;
+    padding-bottom: 40px;
+}
+
+.swiper-slide {
+    text-align: center;
+}
+
+.swiper-slide img {
+    width: 180px;
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+
+body {
+    background-color: #53987a;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    color: #243447;
+}
+
+
+nav {
+    background-color: #243447;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+.marketplace {
+    display: flex;
+    gap: 25px;
+    margin-top: 25px;
+    align-items: flex-start;
+}
+
+.marketplace #results {
+    flex: 3;
+    min-width: 0;
+}
+
+
+.marketplace #results > div {
+    background-color: white;
+    border: 1px solid #aab7c4;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.marketplace img {
+    border-radius: 6px;
+    max-width: 100%;
+}
+
+.marketplace h2 {
+    color: #25476a;
+}
+
+
+.fav_section {
+    flex: 1;
+    background-color: white;
+    border: 1px solid #aab7c4;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#favorites p {
+    background-color: #e8eef5;
+    border: 1px solid #c3cfdb;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+
+button {
+    background-color: #28598a;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #183b60;
+}
+
+
+input {
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    width: 220px;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+
+@media (max-width: 700px) {
+    .marketplace {
+        flex-direction: column;
+    }
+
+    .marketplace #results,
+    .fav_section {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+.about_box {
+    background-color: white;
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    border: 2px solid #243447;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.about_box h1 {
+    color: #28598a;
+}
+
+.about_box p {
+    font-size: 17px;
+    line-height: 1.6;
+}
