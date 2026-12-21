@@ -16,7 +16,7 @@ app.use(express.json())
 app.use(express.static(__dirname + '/public'));
 
 app.get("/", (req, res) => {
-    res.redirect("/about_page.html");
+    res.sendFile("public/about_page.html", { root: __dirname });
 });
 
 app.get("/api/cards", async (req, res) => {
